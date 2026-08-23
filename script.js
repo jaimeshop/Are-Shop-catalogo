@@ -1,4 +1,4 @@
-const numeroWhatsapp = "573128915465";
+const numeroWhatsapp = "573232421879";
 
 const productos = [
   { nombre: "Delineador de labios", precio: 15000, imagen: "imagenesca/delineador-de-labios.png" },
