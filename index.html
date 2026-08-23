@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Are Shop</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header class="header">
+    <h1 class="marca">Are Shop</h1>
+    <div class="redes">
+      <a href="https://www.instagram.com/_vantia_store_" target="_blank">Instagram</a>
+      <a href="https://tiktok.com/@tu_usuario" target="_blank">TikTok</a>
+      <a href="https://wa.me/573232421879" target="_blank">WhatsApp</a>
+    </div>
+  </header>
+
+  <!-- Categorías -->
+  <section class="categorias" id="categorias">
+    <div class="categoria" id="cat-belleza">
+      <img src="imagenesca/categoria-belleza.png" alt="Belleza">
+      <p>Belleza</p>
+    </div>
+  </section>
+
+  <!-- Productos (ocultos al inicio) -->
+  <section class="productos" id="productos" style="display: none;">
+    <button id="btn-volver" class="btn-volver">←volver</button>
+    <input type="text" id="buscador" placeholder="Buscar producto...">
+    <div class="grid-productos" id="grid-productos"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
