@@ -12,22 +12,21 @@ const categorias = [
       { id: "belleza", nombre: "Belleza", imagen: "imagenes/categoria-belleza.png" },
     ],
   },
-  { id: "hombre", nombre: "Hombre", imagen: "imagenes/categoria-belleza.png", proximamente: true, subcategorias: [] },
-  { id: "nino", nombre: "Niño", imagen: "imagenes/categoria-belleza.png", proximamente: true, subcategorias: [] },
-  { id: "hogar", nombre: "Cosas del hogar", imagen: "imagenes/categoria-belleza.png", proximamente: true, subcategorias: [] },
-  { id: "tecnologia", nombre: "Tecnología", imagen: "imagenes/categoria-belleza.png", proximamente: true, subcategorias: [] },
-  { id: "electrodomesticos", nombre: "Electrodomésticos", imagen: "imagenes/categoria-belleza.png", proximamente: true, subcategorias: [] },
+  { id: "hombre", nombre: "Hombre", imagen: "imagenesca/categoria-belleza.png", proximamente: true, subcategorias: [] },
+  { id: "nino", nombre: "Niño", imagen: "imagenesca/categoria-belleza.png", proximamente: true, subcategorias: [] },
+  { id: "hogar", nombre: "Cosas del hogar", imagen: "imagenesca/categoria-belleza.png", proximamente: true, subcategorias: [] },
+  { id: "tecnologia", nombre: "Tecnología", imagen: "imagenesca/categoria-belleza.png", proximamente: true, subcategorias: [] },
 ];
 
 const productos = [
-  { nombre: "Delineador de labios", precio: 15000, imagen: "imagenes/delineador-de-labios.png", subcategoria: "belleza" },
-  { nombre: "Iluminador", precio: 20000, imagen: "imagenes/iluminadores-con-forma.png", subcategoria: "belleza" },
-  { nombre: "Labial líquido", precio: 18000, imagen: "imagenes/labiales-liquidos.png", subcategoria: "belleza" },
-  { nombre: "Lip gloss", precio: 12000, imagen: "imagenes/lip-gloss.png", subcategoria: "belleza" },
-  { nombre: "Pestañina", precio: 22000, imagen: "imagenes/pestañina.png", subcategoria: "belleza" },
-  { nombre: "Polvos compactos", precio: 25000, imagen: "imagenes/polvos-compactos.png", subcategoria: "belleza" },
-  { nombre: "Set pomos y esponjas", precio: 17000, imagen: "imagenes/pomos-y-esponjas.png", subcategoria: "belleza" },
-  { nombre: "Power blush", precio: 19000, imagen: "imagenes/power-blush.png", subcategoria: "belleza" },
+  { nombre: "Delineador de labios", precio: 15000, imagen: "imagenesca/delineador-de-labios.png", subcategoria: "belleza" },
+  { nombre: "Iluminador", precio: 20000, imagen: "imagenesca/iluminadores-con-forma.png", subcategoria: "belleza" },
+  { nombre: "Labial líquido", precio: 18000, imagen: "imagenesca/labiales-liquidos.png", subcategoria: "belleza" },
+  { nombre: "Lip gloss", precio: 12000, imagen: "imagenesca/lip-gloss.png", subcategoria: "belleza" },
+  { nombre: "Pestañina", precio: 22000, imagen: "imagenesca/pestañina.png", subcategoria: "belleza" },
+  { nombre: "Polvos compactos", precio: 25000, imagen: "imagenesca/polvos-compactos.png", subcategoria: "belleza" },
+  { nombre: "Set pomos y esponjas", precio: 17000, imagen: "imagenesca/pomos-y-esponjas.png", subcategoria: "belleza" },
+  { nombre: "Power blush", precio: 19000, imagen: "imagenesca/power-blush.png", subcategoria: "belleza" },
 ];
 
 let categoriaActual = null;
