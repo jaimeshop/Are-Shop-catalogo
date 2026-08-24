@@ -1,10 +1,10 @@
 const numeroWhatsapp = "573232421879";
 
 const productos = [
-  { nombre: "Delineador de labios", precio: 15000, imagen: "imagenesca/delineador-de-labios.png" },
+  { nombre: "Labial líquido sky high", precio: 15000, imagen: "imagenesca/delineador-de-labios.png" },
   { nombre: "Iluminador", precio: 20000, imagen: "imagenesca/iluminadores-con-forma.png" },
-  { nombre: "Labial líquido", precio: 18000, imagen: "imagenesca/labiales-liquidos.png" },
-  { nombre: "Lip gloss", precio: 12000, imagen: "imagenesca/lip-gloss.png" },
+  { nombre: "Lip gloss", precio: 18000, imagen: "imagenesca/labiales-liquidos.png" },
+  { nombre: "Lip gloss con particulas de brillos", precio: 12000, imagen: "imagenesca/lip-gloss.png" },
   { nombre: "Pestañina", precio: 22000, imagen: "imagenesca/pestañina.png" },
   { nombre: "Polvos compactos", precio: 25000, imagen: "imagenesca/polvos-compactos.png" },
   { nombre: "Set pomos y esponjas", precio: 17000, imagen: "imagenesca/pomos-y-esponjas.png" },
