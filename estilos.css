@@ -36,9 +36,15 @@ body {
 }
 
 .categorias {
-  display: flex;
-  justify-content: center;
-  padding: 40px 20px;
+  padding: 30px 20px;
+}
+
+.grid-categorias {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 20px auto 0 auto;
 }
 
 .categoria {
@@ -47,18 +53,48 @@ body {
   border: 2px solid #333;
   border-radius: 12px;
   padding: 15px;
-  width: 280px;
+  background-color: #fff;
+  position: relative;
+}
+
+.categoria.proximamente {
+  cursor: default;
+  opacity: 0.6;
 }
 
 .categoria img {
   width: 100%;
+  height: 200px;
+  object-fit: cover;
   border-radius: 8px;
 }
 
 .categoria p {
-  margin-top: 10px;
+  margin-top: 12px;
   font-weight: bold;
-  font-size: 1.2rem;
+  font-size: 1.3rem;
+}
+
+.etiqueta-proximamente {
+  display: inline-block;
+  margin-top: 5px;
+  font-size: 0.85rem;
+  background-color: #333;
+  color: white;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+.btn-volver {
+  display: block;
+  margin: 0 auto 20px auto;
+  padding: 8px 16px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
 }
 
 .productos {
@@ -97,6 +133,7 @@ body {
   height: 180px;
   object-fit: cover;
   border-radius: 8px;
+  cursor: pointer;
 }
 
 .card-producto h3 {
@@ -117,20 +154,6 @@ body {
   padding: 8px 16px;
   border-radius: 20px;
   font-weight: bold;
-}
-.btn-volver {
-  display: block;
-  margin: 0 auto 20px auto;
-  padding: 8px 16px;
-  background-color: #333;
-  color: white;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  font-size: 1rem;
-}
-.card-producto img {
-  cursor: pointer;
 }
 
 .modal-imagen {

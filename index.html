@@ -13,31 +13,33 @@
     <h1 class="marca">Are Shop</h1>
     <div class="redes">
       <a href="https://www.instagram.com/arestore1" target="_blank">Instagram</a>
-      <a href="https://tiktok.com/@are_store1" target="_blank">TikTok</a>
+      <a href="https://www.tiktok.com/@are_store1" target="_blank">TikTok</a>
       <a href="https://wa.me/573232421879" target="_blank">WhatsApp</a>
     </div>
   </header>
 
-  <!-- Categorías -->
-  <section class="categorias" id="categorias">
-    <div class="categoria" id="cat-belleza">
-      <img src="imagenesca/categoria-belleza.png" alt="Belleza">
-      <p>Belleza</p>
-    </div>
+  <!-- Nivel 1: Categorías principales -->
+  <section class="categorias" id="pantalla-categorias"></section>
+
+  <!-- Nivel 2: Subcategorías -->
+  <section class="categorias" id="pantalla-subcategorias" style="display: none;">
+    <button class="btn-volver" id="btn-volver-sub">← Volver</button>
+    <div class="grid-categorias" id="grid-subcategorias"></div>
   </section>
 
-  <!-- Productos (ocultos al inicio) -->
-  <section class="productos" id="productos" style="display: none;">
-    <button id="btn-volver" class="btn-volver">←volver</button>
+  <!-- Nivel 3: Productos -->
+  <section class="productos" id="pantalla-productos" style="display: none;">
+    <button class="btn-volver" id="btn-volver-prod">← Volver</button>
     <input type="text" id="buscador" placeholder="Buscar producto...">
     <div class="grid-productos" id="grid-productos"></div>
   </section>
 
   <!-- Modal para ampliar imagen -->
-<div id="modal-imagen" class="modal-imagen" style="display: none;">
-  <span id="cerrar-modal" class="cerrar-modal">&times;</span>
-  <img id="imagen-ampliada" src="" alt="Imagen ampliada">
-</div>
+  <div id="modal-imagen" class="modal-imagen" style="display: none;">
+    <span id="cerrar-modal" class="cerrar-modal">&times;</span>
+    <img id="imagen-ampliada" src="" alt="Imagen ampliada">
+  </div>
+
   <script src="script.js"></script>
 </body>
 </html>
