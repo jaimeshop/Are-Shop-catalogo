@@ -129,3 +129,34 @@ body {
   cursor: pointer;
   font-size: 1rem;
 }
+.card-producto img {
+  cursor: pointer;
+}
+
+.modal-imagen {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.85);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-imagen img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 8px;
+}
+
+.cerrar-modal {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: white;
+  font-size: 2.5rem;
+  cursor: pointer;
+}

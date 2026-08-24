@@ -1,7 +1,7 @@
 const numeroWhatsapp = "573232421879";
 
 const productos = [
-  { nombre: "Labial líquido sky high", precio: 15000, imagen: "imagenesca/delineador-de-labios.png" },
+  { nombre: "Labial líquido Sky High", precio: 15000, imagen: "imagenesca/delineador-de-labios.png" },
   { nombre: "Iluminador", precio: 20000, imagen: "imagenesca/iluminadores-con-forma.png" },
   { nombre: "Lip gloss", precio: 18000, imagen: "imagenesca/labiales-liquidos.png" },
   { nombre: "Lip gloss con particulas de brillos", precio: 12000, imagen: "imagenesca/lip-gloss.png" },
@@ -22,7 +22,7 @@ function mostrarProductos(lista) {
     const card = document.createElement("div");
     card.className = "card-producto";
     card.innerHTML = `
-      <img src="${producto.imagen}" alt="${producto.nombre}">
+           <img src="${producto.imagen}" alt="${producto.nombre}" onclick="ampliarImagen('${producto.imagen}')">
       <h3>${producto.nombre}</h3>
       <p>$${producto.precio.toLocaleString("es-CO")}</p>
       <a href="${linkWhatsapp}" target="_blank" class="btn-quiero">Lo quiero</a>
